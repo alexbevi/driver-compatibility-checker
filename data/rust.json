@@ -3,6 +3,10 @@
   "repository": "https://github.com/mongodb/mongo-rust-driver",
   "versions": [
     {
+      "version": "3.11.0",
+      "releaseDate": "2026-12-10"
+    },
+    {
       "version": "3.10.2",
       "releaseDate": "2026-11-23"
     },
@@ -235,5 +239,5 @@
       "releaseDate": "2019-12-19"
     }
   ],
-  "lastUpdated": "2026-11-24T16:05:18.603Z"
+  "lastUpdated": "2026-12-10T21:09:39.819Z"
 }
