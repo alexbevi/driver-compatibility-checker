@@ -3,6 +3,10 @@
   "repository": "https://github.com/mongodb/mongo-c-driver",
   "versions": [
     {
+      "version": "2.6.1",
+      "releaseDate": "2026-12-09"
+    },
+    {
       "version": "2.6.0",
       "releaseDate": "2026-12-02"
     },
@@ -691,5 +695,5 @@
       "releaseDate": "2022-02-01"
     }
   ],
-  "lastUpdated": "2026-12-02T22:30:15.319Z"
+  "lastUpdated": "2026-12-10T15:08:42.769Z"
 }
