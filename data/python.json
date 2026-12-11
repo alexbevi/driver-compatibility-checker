@@ -3,6 +3,10 @@
   "repository": "https://github.com/mongodb/mongo-python-driver",
   "versions": [
     {
+      "version": "4.20.3",
+      "releaseDate": "2026-12-10"
+    },
+    {
       "version": "4.20.2",
       "releaseDate": "2026-11-25"
     },
@@ -239,5 +243,5 @@
       "releaseDate": "2020-02-03"
     }
   ],
-  "lastUpdated": "2026-11-26T14:06:58.895Z"
+  "lastUpdated": "2026-12-11T21:09:21.539Z"
 }
