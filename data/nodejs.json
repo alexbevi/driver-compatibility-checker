@@ -3,6 +3,10 @@
   "repository": "https://github.com/mongodb/node-mongodb-native",
   "versions": [
     {
+      "version": "7.10.1",
+      "releaseDate": "2026-12-16"
+    },
+    {
       "version": "7.10.0",
       "releaseDate": "2026-12-03"
     },
@@ -507,5 +511,5 @@
       "releaseDate": "2023-02-07"
     }
   ],
-  "lastUpdated": "2026-12-04T04:41:26.787Z"
+  "lastUpdated": "2026-12-16T14:44:07.235Z"
 }
